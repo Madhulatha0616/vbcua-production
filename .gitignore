@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.streamlit/
+.DS_Store
+
+database/vbcua.sqlite3
+reports/*.pdf
+reports/*.png
+reports/uploads/*
+!reports/.gitkeep
+!reports/uploads/.gitkeep
